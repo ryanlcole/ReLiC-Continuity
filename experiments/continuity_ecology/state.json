@@ -64,9 +64,9 @@
       "y": 9
     },
     {
-      "age": 732,
-      "energy": 93.28400819189386,
-      "hydration": 85.51259682180805,
+      "age": 744,
+      "energy": 88.24400819189384,
+      "hydration": 85.53659682180805,
       "id": "B",
       "last_action": 3,
       "parents": [],
@@ -89,8 +89,8 @@
           0.563559,
           -0.133987,
           0.048088,
-          3.298922,
-          -0.520382
+          1.734207,
+          0.38759
         ],
         "0011": [
           10.103935,
@@ -114,7 +114,7 @@
           0.0
         ]
       },
-      "seen": 732,
+      "seen": 744,
       "status": "alive",
       "x": 0,
       "y": 11
@@ -318,7 +318,7 @@
     },
     {
       "carbon": 0.0,
-      "water": 0.7515537341674654
+      "water": 0.6250382172591659
     },
     {
       "carbon": 7.0,
@@ -334,7 +334,7 @@
     },
     {
       "carbon": 0.0,
-      "water": 1.0856388253090008
+      "water": 0.9591233084007014
     },
     {
       "carbon": 7.0,
@@ -350,7 +350,7 @@
     },
     {
       "carbon": 0.0,
-      "water": 1.1105104979143052
+      "water": 0.9839949810060058
     },
     {
       "carbon": 7.0,
@@ -366,263 +366,7 @@
     },
     {
       "carbon": 0.0,
-      "water": 2.1599576476423272
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 0.0,
-      "water": 0.7057809294825977
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 0.0,
-      "water": 0.9026608438687702
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 0.0,
-      "water": 3.327900685733207
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 0.0,
-      "water": 2.506660827410656
+      "water": 2.0334421307340254
     },
     {
       "carbon": 7.0,
@@ -830,7 +574,7 @@
     },
     {
       "carbon": 0.0,
-      "water": 0.8536396906648196
+      "water": 0.5792654125742982
     },
     {
       "carbon": 7.0,
@@ -846,7 +590,7 @@
     },
     {
       "carbon": 0.0,
-      "water": 2.4147911492755747
+      "water": 0.7761453269604707
     },
     {
       "carbon": 7.0,
@@ -862,7 +606,7 @@
     },
     {
       "carbon": 0.0,
-      "water": 1.760989457652767
+      "water": 3.2013851688249053
     },
     {
       "carbon": 7.0,
@@ -878,27 +622,7 @@
     },
     {
       "carbon": 0.0,
-      "water": 3.1837727590526073
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 6.82
-    },
-    {
-      "carbon": 7.0,
-      "water": 6.877098088365636
-    },
-    {
-      "carbon": 7.0,
-      "water": 7.0
-    },
-    {
-      "carbon": 7.0,
-      "water": 6.864923410064802
+      "water": 2.3801453105023542
     },
     {
       "carbon": 7.0,
@@ -1085,7 +809,283 @@
       "water": 7.0
     },
     {
-      "carbon": 0.005509375111134016,
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 0.0,
+      "water": 0.72712417375652
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 0.0,
+      "water": 2.288275632367273
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 0.0,
+      "water": 1.6344739407444675
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 0.0,
+      "water": 3.0572572421443054
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 6.394186381739568
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 7.0,
+      "water": 7.0
+    },
+    {
+      "carbon": 0.132024892019434,
       "water": 0.0
     },
     {
@@ -1102,7 +1102,7 @@
     },
     {
       "carbon": 0.0,
-      "water": 1.3847803348028622
+      "water": 1.2582648178945628
     },
     {
       "carbon": 7.0,
@@ -1118,7 +1118,7 @@
     },
     {
       "carbon": 0.0,
-      "water": 1.4700730643967923
+      "water": 1.3435575474884929
     },
     {
       "carbon": 7.0,
@@ -1134,7 +1134,7 @@
     },
     {
       "carbon": 0.0,
-      "water": 0.9472916558255833
+      "water": 0.8207761389172836
     },
     {
       "carbon": 7.0,
@@ -19201,12 +19201,116 @@
       "previous": "a20d46bf9d7eee082d22464589adc13381cda47ea8ef6eae38ac342eb4432b8b",
       "seq": 1383,
       "tick": 732
+    },
+    {
+      "actor": "B",
+      "classification": "VERIFIED_SIMULATION_RESULT",
+      "details": {
+        "fruit": 0.0,
+        "water": 0.18
+      },
+      "hash": "46deea17dd9280c38015ce144b5892d290ba65e675a6bfd988939afbd6500303",
+      "kind": "resource_use",
+      "previous": "846c39b684874b611242de1dcf61d6ac6d088e445b18d92baf99af908a660526",
+      "seq": 1384,
+      "tick": 734
+    },
+    {
+      "actor": "B",
+      "classification": "VERIFIED_SIMULATION_RESULT",
+      "details": {
+        "fruit": 0.0,
+        "water": 0.18
+      },
+      "hash": "111b089d71572c2085b6397c2389073b83a6a2963006fe5211ae22328f35b523",
+      "kind": "resource_use",
+      "previous": "46deea17dd9280c38015ce144b5892d290ba65e675a6bfd988939afbd6500303",
+      "seq": 1385,
+      "tick": 735
+    },
+    {
+      "actor": "B",
+      "classification": "VERIFIED_SIMULATION_RESULT",
+      "details": {
+        "fruit": 0.0,
+        "water": 0.18
+      },
+      "hash": "3cc88d886deb6a9b3baa7f8265a0cc70bf3e6f3375f08ea7a4a3c98c2c31fa1f",
+      "kind": "resource_use",
+      "previous": "111b089d71572c2085b6397c2389073b83a6a2963006fe5211ae22328f35b523",
+      "seq": 1386,
+      "tick": 737
+    },
+    {
+      "actor": "B",
+      "classification": "VERIFIED_SIMULATION_RESULT",
+      "details": {
+        "fruit": 0.0,
+        "water": 0.18
+      },
+      "hash": "b8a26a734949ae273dbef0a8d6edf6dce095329156511a03f7647e0166a47723",
+      "kind": "resource_use",
+      "previous": "3cc88d886deb6a9b3baa7f8265a0cc70bf3e6f3375f08ea7a4a3c98c2c31fa1f",
+      "seq": 1387,
+      "tick": 738
+    },
+    {
+      "actor": "B",
+      "classification": "VERIFIED_SIMULATION_RESULT",
+      "details": {
+        "fruit": 0.0,
+        "water": 0.18
+      },
+      "hash": "fd7d42ebf14a11dd2c65ab07d1ab1c2795e19e64194f38b1b4d0c8b0911cb258",
+      "kind": "resource_use",
+      "previous": "b8a26a734949ae273dbef0a8d6edf6dce095329156511a03f7647e0166a47723",
+      "seq": 1388,
+      "tick": 740
+    },
+    {
+      "actor": "B",
+      "classification": "VERIFIED_SIMULATION_RESULT",
+      "details": {
+        "fruit": 0.0,
+        "water": 0.18
+      },
+      "hash": "1f5aede43b71a3a777bf4ef428931f1beab433d76797387766d9603e34db30eb",
+      "kind": "resource_use",
+      "previous": "fd7d42ebf14a11dd2c65ab07d1ab1c2795e19e64194f38b1b4d0c8b0911cb258",
+      "seq": 1389,
+      "tick": 741
+    },
+    {
+      "actor": "B",
+      "classification": "VERIFIED_SIMULATION_RESULT",
+      "details": {
+        "fruit": 0.0,
+        "water": 0.18
+      },
+      "hash": "8cb27a7763e7d4b712a0e7614085b38d4822139064c001869534297feadd5465",
+      "kind": "resource_use",
+      "previous": "1f5aede43b71a3a777bf4ef428931f1beab433d76797387766d9603e34db30eb",
+      "seq": 1390,
+      "tick": 743
+    },
+    {
+      "actor": "B",
+      "classification": "VERIFIED_SIMULATION_RESULT",
+      "details": {
+        "fruit": 0.0,
+        "water": 0.18
+      },
+      "hash": "2aff4087f0235dc0636554b8bad365b807128bd89a77b38ef16710718c1f2f6a",
+      "kind": "resource_use",
+      "previous": "8cb27a7763e7d4b712a0e7614085b38d4822139064c001869534297feadd5465",
+      "seq": 1391,
+      "tick": 744
     }
   ],
   "maximum_ticks": 20000,
   "plants": [
     {
-      "biomass": 11.638583972000255,
+      "biomass": 11.85800780384698,
       "fruit": 5.0,
       "id": "P1",
       "status": "alive",
@@ -19214,7 +19318,7 @@
       "y": 2
     },
     {
-      "biomass": 11.937071004594504,
+      "biomass": 12.0,
       "fruit": 5.0,
       "id": "P2",
       "status": "alive",
@@ -19222,7 +19326,7 @@
       "y": 2
     },
     {
-      "biomass": 11.593920595848598,
+      "biomass": 11.813344427695323,
       "fruit": 5.0,
       "id": "P3",
       "status": "alive",
@@ -19254,7 +19358,7 @@
       "y": 6
     },
     {
-      "biomass": 11.790463094059458,
+      "biomass": 12.0,
       "fruit": 5.0,
       "id": "P7",
       "status": "alive",
@@ -19262,7 +19366,7 @@
       "y": 6
     },
     {
-      "biomass": 11.721958237848321,
+      "biomass": 11.941382069695047,
       "fruit": 5.0,
       "id": "P8",
       "status": "alive",
@@ -19270,7 +19374,7 @@
       "y": 6
     },
     {
-      "biomass": 11.727058389119492,
+      "biomass": 11.946482220966217,
       "fruit": 5.0,
       "id": "P9",
       "status": "alive",
@@ -19278,7 +19382,7 @@
       "y": 10
     },
     {
-      "biomass": 11.618653757749856,
+      "biomass": 11.838077589596582,
       "fruit": 5.0,
       "id": "P10",
       "status": "alive",
@@ -19286,15 +19390,15 @@
       "y": 10
     },
     {
-      "biomass": 11.666497007181894,
-      "fruit": 4.087914645510877,
+      "biomass": 11.88592083902862,
+      "fruit": 5.0,
       "id": "P11",
       "status": "alive",
       "x": 10,
       "y": 10
     },
     {
-      "biomass": 11.562199722787346,
+      "biomass": 11.781623554634072,
       "fruit": 5.0,
       "id": "P12",
       "status": "alive",
@@ -19302,7 +19406,7 @@
       "y": 10
     },
     {
-      "biomass": 11.637115774439893,
+      "biomass": 11.818264155247668,
       "fruit": 5.0,
       "id": "P13",
       "status": "alive",
@@ -19310,7 +19414,7 @@
       "y": 14
     },
     {
-      "biomass": 11.741691174976078,
+      "biomass": 11.961115006822803,
       "fruit": 5.0,
       "id": "P14",
       "status": "alive",
@@ -19326,7 +19430,7 @@
       "y": 14
     },
     {
-      "biomass": 11.990029822037123,
+      "biomass": 12.0,
       "fruit": 5.0,
       "id": "P16",
       "status": "alive",
@@ -19337,6 +19441,6 @@
   "policy": "observation_only",
   "schema": "relic-ecology/1",
   "seed": 19,
-  "tick": 732,
+  "tick": 744,
   "width": 16
 }
